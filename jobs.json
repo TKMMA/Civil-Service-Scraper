@@ -1,6 +1,20 @@
 {
   "civil_service": [
     {
+      "title": "Park Caretaker I",
+      "job_number": "26-0447",
+      "division": "State Parks",
+      "division_source": "title",
+      "location": "Kauai",
+      "yearly_salary": 54408,
+      "yearly_salary_max": 54408,
+      "pay_grade": "BC-02",
+      "posted": "Fri, 11 Dec 2026",
+      "closing": "Continuous",
+      "link": "https://www.governmentjobs.com/careers/hawaii/jobs/5576580-0",
+      "duties": "Cares for, maintains and beautifies an assigned park area, playground or gymnasium; may operate a power mower; and performs other related duties as assigned."
+    },
+    {
       "title": "Geothermal Compliance Specialist",
       "job_number": "26-0430",
       "division": "Division not listed",
@@ -141,7 +155,7 @@
       "duties": "The Abstractor IX serves as head of a document review section in Land Court registration; examines conveyancing instruments and other documents, and issues Certificates of Title and memoranda of encumbrances; and performs other related duties as assigned. A position at this level makes final independent judgment and decisions on the issuance of Certificates of Title and the making of memoranda of encumbrances which are conclusive as to all matters contained therein ."
     }
   ],
-  "generated_at_utc": "2026-12-12T09:11:34.929496+00:00",
+  "generated_at_utc": "2026-12-14T07:23:42.396627+00:00",
   "rcuh": [
     {
       "title": "OISC Field Supervisor",
@@ -272,5 +286,5 @@
       "duties": "This position involves regular field work in remote and challenging terrain to implement wildfire mitigation and recovery strategies. The overarching aim of this position is to reduce landscape level watershed threats from wildfire within and around the 50,000-acre watershed project area. Manages, plans, implements, coordinates, and facilitates wildland fire prevention and mitigation programs under the guidance of the Mauna Kahalawai Watershed Partnership (MKWP) Program Manager and the MKWP Watershed Management Plan. Works as part of a team to serve the MKWP mission to reverse the negative trend of forest degradation caused by threats such as invasive species, human impacts, and especially..."
     }
   ],
-  "rcuh_generated_at_utc": "2026-12-12T09:11:34.929496+00:00"
+  "rcuh_generated_at_utc": "2026-12-14T07:23:42.396627+00:00"
 }
