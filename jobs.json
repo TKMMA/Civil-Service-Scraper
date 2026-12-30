@@ -1,6 +1,20 @@
 {
   "civil_service": [
     {
+      "title": "Natural Resources Management Specialist IV",
+      "job_number": "26-0459",
+      "division": "Forestry and Wildlife",
+      "division_source": "duties",
+      "location": "Lihue, Kauai",
+      "yearly_salary": 66324,
+      "yearly_salary_max": 80736,
+      "pay_grade": "SR-22",
+      "posted": "Wed, 30 Dec 2026",
+      "closing": "Continuous",
+      "link": "https://www.governmentjobs.com/careers/hawaii/jobs/5588157-0",
+      "duties": "The objective of the State's Natural Area Reserves Management program is to preserve the State's unique natural ecosystems and geologic formations. Natural Area Reserves, Forest Reserves, and Wildlife Sanctuaries encompass diverse ecosystems including forests, wetlands, offshore islands, bogs, grasslands, marine coastal areas, lava flows, coastal dunes and snowy alpine terrain. They support many highly specialized plant and animal species unique to Hawaii. The Natural Resources Management Specialists (NRMS) are responsible for the development and implementation of operational management plans for natural area reserves and other natural areas that involve a variety of activities to prevent disruption of pristine areas or the degradation of sites, and to recover critically imperiled areas and native ecosystems and species. Such activities include inventory of species and ecosystem conditions; protection of areas; development and implementation of innovative management prescriptions; monitoring ecosystem and species trends; implementing adaptive management as needed; and designing and implementing educational and scientific projects, programs, and studies. Positions at this level perform assignments independently and encompass the full range of activities involving the management of natural areas. Scope of responsibility includes the planning, coordinating, implementing, and evaluating of assigned projects which may involve entire natural areas, or may focus on specific portions of an area. Typical activities include monitoring and managing natural areas, providing consultation to other professionals regarding natural resources management and planning activities; and providing information and education to groups, individuals, and others regarding natural area management activities, goals, and objectives; and perform other duties as assigned."
+    },
+    {
       "title": "Geothermal Compliance Specialist",
       "job_number": "26-0430",
       "division": "Division not listed",
@@ -155,8 +169,24 @@
       "duties": "The Abstractor IX serves as head of a document review section in Land Court registration; examines conveyancing instruments and other documents, and issues Certificates of Title and memoranda of encumbrances; and performs other related duties as assigned. A position at this level makes final independent judgment and decisions on the issuance of Certificates of Title and the making of memoranda of encumbrances which are conclusive as to all matters contained therein ."
     }
   ],
-  "generated_at_utc": "2026-12-29T01:31:02.342048+00:00",
+  "generated_at_utc": "2026-12-30T23:53:56.553555+00:00",
   "rcuh": [
+    {
+      "title": "CCRT Horticultural Technician",
+      "job_number": "226807",
+      "project": "PBRC",
+      "division": "Forestry and Wildlife",
+      "division_source": "posting",
+      "location": "Oahu",
+      "fte": "100.0%",
+      "pay_frequency": "Monthly",
+      "yearly_salary": 42000,
+      "yearly_salary_max": 51000,
+      "posted": "12/29/2026",
+      "closing": "01/03/2027",
+      "link": "https://hr.rcuh.com/psc/hcmprd_exapp/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=226807&PostingSeq=1",
+      "duties": "Applies horticultural methods for propagating, cultivating and maintaining seedlings of native Hawaiian plants. Assists with weeding, mixing media, plant propagation, pest control, maintenance of irrigation systems and timers and sanitation of growing containers. Assists with seed collection, seed storage plant material collection, plant propagation, weeding, outplanting, pest control and watering. Inspects plants in Makiki nursery and other nurseries prior to outplanting to minimize the ingress of pests and pathogens into the natural communities. Aids in the research of the propagation of Hawaiian plants and native ecosystem restoration. Serves as custodian for all equipment, tools..."
+    },
     {
       "title": "HCRI Natural Resources Contracts Associate",
       "job_number": "226790",
@@ -201,7 +231,7 @@
       "yearly_salary": 60991,
       "yearly_salary_max": 63438,
       "posted": "11/24/2026",
-      "closing": "12/29/2026",
+      "closing": "01/06/2027",
       "link": "https://hr.rcuh.com/psc/hcmprd_exapp/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=226745&PostingSeq=1",
       "duties": "Manages and oversees all OISC field operations necessary to implement action plans targeting invasive plant and/or animal species for control. Directs, supervises, and assigns work to OISC field staff (10 FTEs). Supervises support staff field crews directly or delegates responsibility to Field Crew Leaders. Assists the OISC Manager in 1) translating the action plans, with guidance from the OISC Steering Committee and subject matter experts, into appropriate on-the-ground accomplishments, and 2) establishing priorities for and guidance of all OISC field operations to achieve the project mission objectives. Participates and trains field leaders, volunteers, and associates in all aspects of..."
     },
@@ -249,7 +279,7 @@
       "yearly_salary": 52512,
       "yearly_salary_max": 60991,
       "posted": "10/23/2026",
-      "closing": "12/31/2026",
+      "closing": "01/14/2027",
       "link": "https://hr.rcuh.com/psc/hcmprd_exapp/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=226674&PostingSeq=1",
       "duties": "Plans, coordinates, implements, and assists with rangeland management, wildfire mitigation, and watershed protection components of the PCSU Maui Nui Fire Management Project. Assists with directing and managing field crew with minimal supervision, performing various resource management and monitoring activities. Duties include, but are not limited to, collection and analysis of technical field data using standardized methods to assess vegetation consumption, fuel loading, soil stability, and distribution of native and non-native plant species within and around designated management units. Implements rangeland and fuels management actions, including invasive plant control using chemical and..."
     },
@@ -302,5 +332,5 @@
       "duties": "This position involves regular field work in remote and challenging terrain to implement wildfire mitigation and recovery strategies. The overarching aim of this position is to reduce landscape level watershed threats from wildfire within and around the 50,000-acre watershed project area. Manages, plans, implements, coordinates, and facilitates wildland fire prevention and mitigation programs under the guidance of the Mauna Kahalawai Watershed Partnership (MKWP) Program Manager and the MKWP Watershed Management Plan. Works as part of a team to serve the MKWP mission to reverse the negative trend of forest degradation caused by threats such as invasive species, human impacts, and especially..."
     }
   ],
-  "rcuh_generated_at_utc": "2026-12-29T01:31:02.342048+00:00"
+  "rcuh_generated_at_utc": "2026-12-30T23:53:56.553555+00:00"
 }
